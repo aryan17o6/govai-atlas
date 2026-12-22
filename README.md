@@ -2,6 +2,8 @@
 
 **One open, searchable dataset of the AI and algorithmic systems that governments say they use.**
 
+**Website: https://aryan17o6.github.io/govai-atlas/**
+
 Several governments now publish registers of the AI and algorithms they run: the United States, Canada, the Netherlands and the United Kingdom among them. Each register uses its own format, its own words and its own website. GovAI Atlas fetches them every week, converts every entry into one common format, and publishes the result as CSV, JSON Lines and a searchable website.
 
 As of December 2026 that is about **5,900 systems** from four national registers, from fraud detection and benefit triage to chatbots and translation tools.
