@@ -1,0 +1,62 @@
+[
+  {
+    "key": "us_federal",
+    "country": "US",
+    "name": "Federal Agency AI Use Case Inventory (2025)",
+    "publisher": "Office of Management and Budget, Executive Office of the President",
+    "home": "https://github.com/ombegov/2025-Federal-Agency-AI-Use-Case-Inventory",
+    "data_url": "https://raw.githubusercontent.com/ombegov/2025-Federal-Agency-AI-Use-Case-Inventory/main/Data/2025_individually_reported_AI_use_cases.csv",
+    "licence": "U.S. Government work (public domain in the United States)",
+    "licence_url": "https://www.usa.gov/government-copyright",
+    "language": "en",
+    "records": 3610,
+    "state": "ok",
+    "fetched_at": "2026-12-22T19:23:06+00:00",
+    "note": ""
+  },
+  {
+    "key": "ca_federal",
+    "country": "CA",
+    "name": "Government of Canada AI Register (MVP)",
+    "publisher": "Treasury Board of Canada Secretariat",
+    "home": "https://open.canada.ca/data/en/dataset/fcbc0200-79ba-4fa4-94a6-00e32facea6b",
+    "data_url": "https://open.canada.ca/data/api/action/package_show?id=fcbc0200-79ba-4fa4-94a6-00e32facea6b",
+    "licence": "Open Government Licence – Canada",
+    "licence_url": "https://open.canada.ca/en/open-government-licence-canada",
+    "language": "en",
+    "records": 412,
+    "state": "ok",
+    "fetched_at": "2026-12-22T19:23:08+00:00",
+    "note": ""
+  },
+  {
+    "key": "nl_register",
+    "country": "NL",
+    "name": "Algoritmeregister van de Nederlandse overheid",
+    "publisher": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
+    "home": "https://algoritmes.overheid.nl",
+    "data_url": "https://algoritmes.overheid.nl/api/downloads/NLD?filetype=csv",
+    "licence": "Text may be reused (algoritmes.overheid.nl copyright page); no endorsement by the Dutch government implied",
+    "licence_url": "https://algoritmes.overheid.nl/nl/footer/copyright",
+    "language": "nl",
+    "records": 1718,
+    "state": "ok",
+    "fetched_at": "2026-12-22T19:23:13+00:00",
+    "note": "2 duplicate ids dropped"
+  },
+  {
+    "key": "uk_atrs",
+    "country": "GB",
+    "name": "Algorithmic Transparency Recording Standard records",
+    "publisher": "Government Digital Service (GOV.UK)",
+    "home": "https://www.gov.uk/algorithmic-transparency-records",
+    "data_url": "https://www.gov.uk/api/search.json?filter_format=algorithmic_transparency_record&fields=title,link,public_timestamp,description&count=100&start=0",
+    "licence": "Open Government Licence v3.0",
+    "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "language": "en",
+    "records": 162,
+    "state": "ok",
+    "fetched_at": "2026-12-22T19:26:23+00:00",
+    "note": ""
+  }
+]

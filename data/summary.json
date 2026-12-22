@@ -1,0 +1,204 @@
+{
+  "generated_at": "2026-12-22T19:26:23+00:00",
+  "total": 5902,
+  "countries": {
+    "CA": {
+      "total": 412,
+      "status_in_development": 182,
+      "generative_ai": 152,
+      "level_national": 412,
+      "status_in_use": 160,
+      "status_retired": 28,
+      "status_unknown": 42
+    },
+    "GB": {
+      "total": 162,
+      "status_retired": 7,
+      "level_national": 149,
+      "status_pilot": 48,
+      "generative_ai": 26,
+      "level_local": 13,
+      "status_in_use": 97,
+      "status_in_development": 10
+    },
+    "NL": {
+      "total": 1718,
+      "status_in_use": 1561,
+      "high_impact": 798,
+      "level_national": 524,
+      "level_local": 1100,
+      "status_in_development": 83,
+      "status_retired": 74,
+      "generative_ai": 125,
+      "level_regional": 94
+    },
+    "US": {
+      "total": 3610,
+      "status_in_use": 1039,
+      "level_national": 3610,
+      "status_in_development": 1479,
+      "status_pilot": 440,
+      "status_retired": 314,
+      "high_impact": 445,
+      "generative_ai": 1101,
+      "status_unknown": 338
+    }
+  },
+  "top_organisations": [
+    {
+      "country": "US",
+      "organisation": "Department of Health and Human Services",
+      "records": 447
+    },
+    {
+      "country": "US",
+      "organisation": "National Aeronautics and Space Administration",
+      "records": 425
+    },
+    {
+      "country": "US",
+      "organisation": "Department of Veterans Affairs",
+      "records": 367
+    },
+    {
+      "country": "US",
+      "organisation": "Department of Energy",
+      "records": 340
+    },
+    {
+      "country": "US",
+      "organisation": "Department of Justice",
+      "records": 314
+    },
+    {
+      "country": "US",
+      "organisation": "Department of the Interior",
+      "records": 246
+    },
+    {
+      "country": "US",
+      "organisation": "Department of Homeland Security",
+      "records": 238
+    },
+    {
+      "country": "US",
+      "organisation": "Department of Commerce",
+      "records": 223
+    },
+    {
+      "country": "US",
+      "organisation": "Department of Agriculture",
+      "records": 162
+    },
+    {
+      "country": "US",
+      "organisation": "Department of the Treasury",
+      "records": 129
+    },
+    {
+      "country": "NL",
+      "organisation": "Gemeente Amsterdam",
+      "records": 73
+    },
+    {
+      "country": "US",
+      "organisation": "Department of Transportation",
+      "records": 70
+    },
+    {
+      "country": "NL",
+      "organisation": "Belastingdienst",
+      "records": 69
+    },
+    {
+      "country": "US",
+      "organisation": "Securities and Exchange Commission",
+      "records": 60
+    },
+    {
+      "country": "US",
+      "organisation": "Department of State",
+      "records": 60
+    },
+    {
+      "country": "US",
+      "organisation": "Tennessee Valley Authority",
+      "records": 59
+    },
+    {
+      "country": "US",
+      "organisation": "Department of Education",
+      "records": 56
+    },
+    {
+      "country": "NL",
+      "organisation": "Gemeente Den Haag",
+      "records": 56
+    },
+    {
+      "country": "US",
+      "organisation": "Federal Deposit Insurance Corporation",
+      "records": 50
+    },
+    {
+      "country": "US",
+      "organisation": "General Services Administration",
+      "records": 49
+    },
+    {
+      "country": "NL",
+      "organisation": "Douane",
+      "records": 48
+    },
+    {
+      "country": "NL",
+      "organisation": "Gemeente Utrecht",
+      "records": 45
+    },
+    {
+      "country": "US",
+      "organisation": "Department of Labor",
+      "records": 41
+    },
+    {
+      "country": "US",
+      "organisation": "Federal Reserve Board",
+      "records": 38
+    },
+    {
+      "country": "US",
+      "organisation": "Small Business Administration",
+      "records": 34
+    }
+  ],
+  "sources": [
+    {
+      "key": "us_federal",
+      "country": "US",
+      "records": 3610,
+      "state": "ok",
+      "fetched_at": "2026-12-22T19:23:06+00:00"
+    },
+    {
+      "key": "ca_federal",
+      "country": "CA",
+      "records": 412,
+      "state": "ok",
+      "fetched_at": "2026-12-22T19:23:08+00:00"
+    },
+    {
+      "key": "nl_register",
+      "country": "NL",
+      "records": 1718,
+      "state": "ok",
+      "fetched_at": "2026-12-22T19:23:13+00:00"
+    },
+    {
+      "key": "uk_atrs",
+      "country": "GB",
+      "records": 162,
+      "state": "ok",
+      "fetched_at": "2026-12-22T19:26:23+00:00"
+    }
+  ]
+}
