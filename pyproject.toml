@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "govai-atlas"
+version = "0.1.0"
+description = "One open, searchable dataset of the AI and algorithmic systems governments disclose: US, Canada, Netherlands and UK registers in a common format, refreshed weekly."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Aryan Ojha", email = "aryan@truvad.com" }]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["ai-register", "algorithm-register", "government", "public-sector-ai", "transparency", "open-data", "ai-governance"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+  "Topic :: Sociology",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4"]
+
+[project.scripts]
+govai-atlas = "govai_atlas.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/aryan17o6/govai-atlas"
+Issues = "https://github.com/aryan17o6/govai-atlas/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/govai_atlas"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501", "E731"]

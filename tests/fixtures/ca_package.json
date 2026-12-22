@@ -1,0 +1,1 @@
+{"success": true, "result": {"resources": [{"format": "PDF", "url": "https://example.org/changelog.pdf", "last_modified": "2026-04-28T19:48:08"}, {"format": "CSV", "url": "https://example.org/old.csv", "last_modified": "2025-11-28T10:00:00"}, {"format": "CSV", "url": "https://example.org/new.csv", "last_modified": "2026-04-28T20:10:07"}]}}

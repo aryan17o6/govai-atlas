@@ -1,0 +1,57 @@
+name: Refresh data and site
+
+# Every Monday, on demand, and after code changes: fetch the registers, commit the dataset
+# (so the git history records how each register changes), then publish the website.
+on:
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["src/**", ".github/workflows/refresh.yml"]
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - run: govai-atlas build --data data
+      - run: govai-atlas stats --data data
+      - name: Commit the dataset if it changed
+        run: |
+          git config user.name "govai-atlas bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet -- data/by_source; then
+            echo "No register changed."
+          else
+            git commit -m "data: weekly refresh $(date -u +%Y-%m-%d)"
+            git push
+          fi
+      - run: govai-atlas site --data data --out site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  pages:
+    needs: data
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
